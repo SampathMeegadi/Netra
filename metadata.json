@@ -1,0 +1,14 @@
+{
+  "name": "NETRA - Neural Emotion & Trend-based Risk Analysis System",
+  "description": "Advanced AI-powered monitoring system for the elderly featuring 4 layers of AI: Perception (Vision/Audio), Reasoning (Risk), Insight (XAI), and Interaction (TTS/Avatar).",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI-powered emotion detection",
+    "Real-time risk scoring engine",
+    "Empathetic chat interface",
+    "Caregiver analytics dashboard"
+  ]
+}
